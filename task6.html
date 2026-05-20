@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Converter New HTML Conversion Template Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 1.2em;
+            color: #000;
+            margin: 0 0 5px 0;
+        }
+        .breadcrumb {
+            font-size: 0.8em;
+            color: #00008b;
+            margin-bottom: 20px;
+        }
+        .form-section {
+            border-top: 1px solid #ccc;
+            padding-top: 20px;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            flex: 0 0 150px;
+            font-weight: bold;
+            color: #333;
+        }
+        .form-group .required::before {
+            content: '* ';
+            color: red;
+        }
+        .form-group input[type="text"],
+        .form-group select,
+        .form-group textarea {
+            flex: 1;
+            padding: 5px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+        .form-group select {
+            width: 100%;
+        }
+        .form-group .dual-selects {
+            display: flex;
+            gap: 10px;
+        }
+        .form-group .dual-selects select {
+            flex: 1;
+        }
+        .radio-group {
+            margin-bottom: 20px;
+        }
+        .radio-group label {
+            margin-right: 20px;
+        }
+        .radio-group input[type="radio"] {
+            margin-right: 5px;
+        }
+        .browse-button {
+            background-color: #e0e0e0;
+            border: 1px solid #ccc;
+            padding: 5px 10px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .date-input {
+            display: flex;
+            align-items: center;
+        }
+        .date-input input[type="text"] {
+            flex: 1;
+        }
+        .date-input .calendar-icon {
+            margin-left: 5px;
+            cursor: pointer;
+        }
+        .full-width-textarea {
+            width: 100%;
+            height: 80px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Dynamic Converter New HTML Conversion Template Form</h1>
+    <div class="breadcrumb">Administration --> Dynamic Converter Admin --> Dynamic Converter New HTML Conversion Template Form</div>
+
+    <div class="form-section">
+        <div class="form-group">
+            <label class="required">Content ID</label>
+            <input type="text">
+        </div>
+        <div class="form-group">
+            <label class="required">Type</label>
+            <select>
+                <option>ADACCT - Acme Accounting Department</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label class="required">Title</label>
+            <input type="text">
+        </div>
+        <div class="form-group">
+            <label class="required">Filer</label>
+            <div class="dual-selects">
+                <select>
+                    <option>sysadmin</option>
+                </select>
+                <select>
+                    <option>sysadmin</option>
+                </select>
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="required">Security Group</label>
+            <select>
+                <option>Public</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <div class="form-group radio-group">
+            <label>Template Format</label>
+            <div>
+                <label><input type="radio" name="template_format" checked> HTML Conversion Template</label>
+                <label><input type="radio" name="template_format"> Classic HTML Conversion Template</label>
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="required">Revision</label>
+            <input type="text" value="1">
+        </div>
+        <div class="form-group">
+            <label>Folder</label>
+            <input type="text">
+            <button class="browse-button">Browse...</button>
+        </div>
+        <div class="form-group">
+            <label>Hidden</label>
+            <select></select>
+        </div>
+        <div class="form-group">
+            <label>Comments</label>
+            <textarea class="full-width-textarea"></textarea>
+        </div>
+        <div class="form-group">
+            <label>User Access List</label>
+            <textarea class="full-width-textarea"></textarea>
+        </div>
+        <div class="form-group">
+            <label>Trash Delete Old Name</label>
+            <textarea class="full-width-textarea"></textarea>
+        </div>
+        <div class="form-group">
+            <label>Trash Delete Location</label>
+            <input type="text">
+            <button class="browse-button">Browse...</button>
+        </div>
+        <div class="form-group">
+            <label>Trash Delete Date</label>
+            <div class="date-input">
+                <input type="text">
+                <span class="calendar-icon">📅</span>
+            </div>
+        </div>
+        <div class="form-group">
+            <label>Trash Deleter</label>
+            <input type="text">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

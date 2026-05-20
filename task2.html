@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidates Registration Page</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #f5e9d2;
+    }
+    h2 {
+      text-align: center;
+      color: #5a3d0c;
+    }
+    b {
+      text-decoration: underline;
+      display: block;
+      margin-bottom: 15px;
+      color: #4a2e05;
+    }
+    form {
+      width: 700px;
+      margin: auto;
+      background-color: #fff8ef;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #cbb58b;
+    }
+    table {
+      width: 100%;
+    }
+    td {
+      padding: 8px;
+      vertical-align: middle;
+    }
+    label {
+      font-weight: bold;
+      color: #4a2e05;
+    }
+    input[type="text"],
+    input[type="email"],
+    select,
+    input[type="file"] {
+      width: 95%;
+      padding: 6px;
+      border: 1px solid #c7a97d;
+      border-radius: 5px;
+    }
+    input[type="radio"] {
+      margin-right: 5px;
+    }
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 8px 16px;
+      background-color: #b78a50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background-color: #926a3a;
+    }
+  </style>
+</head>
+<body>
+  <h2>Candidates Registration Page</h2>
+  
+  <form>
+    <b>FILL IN THE FOLLOWING FORM</b>
+    <table>
+      <tr>
+        <td><label>Candidate Name</label></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Mother Name</label></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Birth Date</label></td>
+        <td>
+          <select>
+            <option>Day</option>
+            <option>1</option><option>2</option><option>3</option>
+          </select>
+        </td>
+        <td>
+          <select>
+            <option>Month</option>
+            <option>Jan</option><option>Feb</option><option>Mar</option>
+          </select>
+        </td>
+        <td>
+          <select>
+            <option>Year</option>
+            <option>2000</option><option>2001</option><option>2002</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label>Gender</label></td>
+        <td colspan="3">
+          <input type="radio" name="gender"> Male
+          <input type="radio" name="gender"> Female
+        </td>
+      </tr>
+
+      <tr>
+        <td><label>Nationality</label></td>
+        <td colspan="3"><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Governorate</label></td>
+        <td colspan="3">
+          <select>
+            <option>Select</option>
+            <option>Maharashtra</option>
+            <option>Karnataka</option>
+            <option>Delhi</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label>National ID</label></td>
+        <td colspan="3"><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Education Degree</label></td>
+        <td colspan="3"><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Last Certificate From</label></td>
+        <td><input type="text"></td>
+        <td colspan="2"><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Current Job Title</label></td>
+        <td><input type="text" placeholder="Title"></td>
+        <td>working at</td>
+        <td><input type="text" placeholder="Company"></td>
+      </tr>
+
+      <tr>
+        <td><label>E-mail</label></td>
+        <td colspan="3"><input type="email"></td>
+      </tr>
+
+      <tr>
+        <td><label>Mobile</label></td>
+        <td colspan="3"><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label>Participate to List</label></td>
+        <td colspan="3">
+          <select>
+            <option>Select</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label>Upload your personal image</label></td>
+        <td colspan="3"><input type="file"></td>
+      </tr>
+
+      <tr>
+        <td></td>
+        <td><input type="submit" value="Submit"></td>
+        <td><input type="reset" value="Reset"></td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
